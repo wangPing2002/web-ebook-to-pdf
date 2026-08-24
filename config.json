@@ -1,0 +1,46 @@
+{
+  "browser": {
+    "channel": "msedge",
+    "headless": false,
+    "viewport_width": 1600,
+    "viewport_height": 950,
+    "profile_dir": "reader_profile"
+  },
+  "reader": {
+    "reader_selector": "#readerContent",
+    "next_button_selector": "a.btn-next-part",
+    "access_limit_texts": [
+      "试读部分已看完",
+      "非授权用户暂无法获得全文内容",
+      "暂无法获得全文内容"
+    ]
+  },
+  "capture": {
+    "max_chapters": 3,
+    "overlap": 80,
+    "scroll_wait_ms": 500,
+    "bottom_tolerance": 5,
+    "reader_ready_timeout_ms": 15000,
+    "chapter_change_timeout_ms": 15000,
+    "screenshot_retries": 4
+  },
+  "pagination": {
+    "page_ratio": 1.4142857142857144,
+    "search_window": 180,
+    "scan_step": 4,
+    "band_height": 8,
+    "analysis_width": 240,
+    "min_page_ratio": 0.72
+  },
+  "pdf": {
+    "title": "Web Ebook Export",
+    "margin_mm": 10.0
+  },
+  "paths": {
+    "captures_dir": "output/captures",
+    "merged_dir": "output/merged",
+    "pages_dir": "output/pages",
+    "final_dir": "output/final",
+    "output_pdf_name": "ebook.pdf"
+  }
+}

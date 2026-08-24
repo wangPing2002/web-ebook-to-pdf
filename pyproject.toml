@@ -1,0 +1,38 @@
+[project]
+name = "web-ebook-to-pdf"
+version = "0.1.0"
+description = "Capture lawfully accessible web ebook content and export it to a paginated PDF."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=11.0",
+    "playwright>=1.50",
+    "reportlab>=4.0",
+]
+
+[project.scripts]
+ebook-to-pdf = "web_ebook_to_pdf.main:main"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.15",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/web_ebook_to_pdf"]
+
+[tool.uv]
+package = true
+
+[tool.mypy]
+python_version = "3.12"
+check_untyped_defs = true
+show_error_codes = true
+
+[[tool.mypy.overrides]]
+module = ["reportlab.*"]
+ignore_missing_imports = true
